@@ -17,18 +17,17 @@ Content-Type: application/json
     "success": true,
     "data": [
         {
-            "cctvName": "가덕영업소",
-            "xCoord": 128.8173442,
-            "yCoord": 35.0256198,
-            "url": "http://www.utic.go.kr/view/map/cctvStream.jsp?cctvid=L010023&cctvname=%25EC%2582%25BC%25EA%25B0%2581%25EC%25A7%2580&kind=Seoul&cctvip=null&cctvch=51&id=23&cctvpasswd=null&cctvport=null"
+            "cctv_Url": "http://www.utic.go.kr/view/map/cctvStream.jsp?cctvid=L010001&cctvName=상암사거리&kind=Seoul&cctvip=null&cctvch=51&id=1&cctvpasswd=null&cctvport=null",
+            "cctvName": "상암사거리",
+            "xCoord": "126.899",
+            "yCoord": "37.5731"
         },
         {
-            "cctvName": "거가1교",
-            "xCoord": 128.7319259,
-            "yCoord": 35.0177349,
-            "url": "http://www.utic.go.kr/view/map/cctvStream.jsp?cctvid=L010023&cctvname=%25EC%2582%25BC%25EA%25B0%2581%25EC%25A7%2580&kind=Seoul&cctvip=null&cctvch=51&id=23&cctvpasswd=null&cctvport=null"
-        },
-        ...
+            "cctv_Url": "http://www.utic.go.kr/view/map/cctvStream.jsp?cctvid=L010002&cctvName=상암교&kind=Seoul&cctvip=null&cctvch=51&id=2&cctvpasswd=null&cctvport=null",
+            "cctvName": "상암교",
+            "xCoord": "126.899",
+            "yCoord": "37.5665"
+        }
     ]
 }
 ```
