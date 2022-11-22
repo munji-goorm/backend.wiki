@@ -19,14 +19,14 @@ Content-Type: application/json
         {
             "cctv_Url": "http://www.utic.go.kr/view/map/cctvStream.jsp?cctvid=L010001&cctvName=상암사거리&kind=Seoul&cctvip=null&cctvch=51&id=1&cctvpasswd=null&cctvport=null",
             "cctvName": "상암사거리",
-            "xCoord": "126.899",
-            "yCoord": "37.5731"
+            "XCoord": "126.899",
+            "YCoord": "37.5731"
         },
         {
             "cctv_Url": "http://www.utic.go.kr/view/map/cctvStream.jsp?cctvid=L010002&cctvName=상암교&kind=Seoul&cctvip=null&cctvch=51&id=2&cctvpasswd=null&cctvport=null",
             "cctvName": "상암교",
-            "xCoord": "126.899",
-            "yCoord": "37.5665"
+            "XCoord": "126.899",
+            "YCoord": "37.5665"
         }
     ]
 }
